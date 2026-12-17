@@ -4,4 +4,4 @@
 
 GitHub Actions 在每次推送时运行同样的命令。分支推送上传 Nightly 包。推送与 `package.json` 版本匹配的 `v<版本>` 标签时，工作流把同一个包发布到 npm 和 GitHub Release。
 
-npm 首次发布使用仓库的 `NPM_TOKEN` secret，令牌需有发布权限并允许绕过发布时的 2FA。包创建后，可在 npm 为 `build.yml` 配置 Trusted Publishing，允许直接发布，再移除令牌。npm 发布命令禁用了 provenance，因为包清单未指定 GitHub 仓库地址。 [npm Trusted Publishing](https://docs.npmjs.com/trusted-publishers/)
+发版前在 npm 核对 [Trusted Publishing](https://docs.npmjs.com/trusted-publishers/) 授权，仓库为 `DshWorkspace/dsh-simplify-path`，工作流为 `build.yml`，允许直接发布。新绑定须在两天内完成首次发布。包内仓库地址应与实际仓库一致，以便生成来源证明。

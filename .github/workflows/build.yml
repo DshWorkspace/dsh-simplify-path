@@ -57,7 +57,7 @@ jobs:
         with:
           name: dsh-simplify-path
           path: artifacts
-      - run: npm publish "./artifacts/dsh-simplify-path-${RELEASE_VERSION}.tgz" --access public --provenance=false
+      - run: npm publish "./artifacts/dsh-simplify-path-${RELEASE_VERSION}.tgz" --access public
         env:
           RELEASE_VERSION: ${{ needs.build.outputs.release-version }}
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
