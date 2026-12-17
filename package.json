@@ -1,6 +1,7 @@
 {
   "name": "dsh-simplify-path",
   "version": "0.1.2",
+  "icon": "./assets/simplify-path-icon.svg",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/DshWorkspace/dsh-simplify-path.git"
@@ -18,6 +19,7 @@
     "./package.json": "./package.json"
   },
   "files": [
+    "assets/simplify-path-icon.svg",
     "dist/client.js",
     "dist/THIRD-PARTY-LICENSES.txt",
     "src/host.js",

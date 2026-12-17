@@ -1,4 +1,4 @@
-# dsh-simplify-path
+# <img src="assets/simplify-path-icon.svg" width="30" height="30" alt=""> dsh-simplify-path
 
 简化 DeepSeek Harness Web 中的文件路径。规则按以下顺序匹配。
 
