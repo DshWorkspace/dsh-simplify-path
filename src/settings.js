@@ -48,9 +48,10 @@ export function Preferences({ t, usePreferences, setPreference }) {
 
   const disabled = snapshot.status !== 'ready' || !snapshot.writable || saving
   return h('div', null,
-    Object.entries(defaults).map(([field, initial]) => {
+    Object.entries(defaults).map(([field, initial], index) => {
       const label = t(field)
-      return h('label', { key: field, style: preferenceRowStyle },
+      const style = index === 0 ? preferenceRowStyle : { ...preferenceRowStyle, borderTop: '0.5px solid var(--dsw-alias-border-l2)' }
+      return h('label', { key: field, style },
         h('span', null, label),
         h(Switch, {
           label, checked: snapshot.value?.[field] ?? initial, disabled,
